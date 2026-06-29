@@ -1,4 +1,5 @@
 terraform {
-	required_verion =">=1.0"
+	required_version = " >=1.0 "
 }
-resource "null_resource" "example2"
+resource "null_resource" "example2"{
+}
